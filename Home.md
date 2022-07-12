@@ -1,7 +1,7 @@
 # Welcome to the HUNGRIMA-STORE wiki!
 ![image](https://user-images.githubusercontent.com/71763901/178481212-e1f02256-86d9-43c7-abe4-91d40a3c37de.png)
 This a system to help one manage stock with various components including:
-## * sales
+* sales
 ![image](https://user-images.githubusercontent.com/71763901/178481695-7f8305e0-2f79-45c1-bd19-a8e138c53c7d.png)
 > This module helps one make sales for customers already in the system from various products in the store
 * supply
