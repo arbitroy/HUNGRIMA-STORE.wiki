@@ -19,5 +19,5 @@ This a system to help one manage stock with various components including:
 * Invoice
 ![image](https://user-images.githubusercontent.com/71763901/178483268-d49720b0-dd61-4532-9fc6-302f9b22ae1e.png)
 > Generate invoices on sales you have made for your customers
-``
-Technologies used include : java, [MaterialFX](https://github.com/palexdev/MaterialFX) & [itextpdf](https://github.com/itext/itext7)
+
+> Technologies used include : java, [MaterialFX](https://github.com/palexdev/MaterialFX) & [itextpdf](https://github.com/itext/itext7)
